@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Atividade</title>
+    <link rel="shortcut icon" href="favi.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>ATIVIDADE DE HTML e CSS</h1>
+        <nav>
+            <ul>
+            <li><a href="#HTML">HTML</a></li>
+            <li><a href="#CSS">CSS</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <!-- SEÇÃO HTML -->
+         <section id="html" class="card">
+            <h2>PERGUNTAS SOBRE HTML</h2>
+            
+            <ol>
+                <li>
+                    <strong>O que significa HTML?</strong>
+                    <p>Significa <em>HyperText Markup Language</em> (Linguagem de Marcação de Hipertexto). É a linguagem padrão utilizada para estruturar páginas na web.</p>
+                </li>
+                
+                <li>
+                    <strong>O que é TAGS em HTML?</strong>
+                    <p>Tags são elementos de código utilizados para marcar e definir como os conteúdos (textos, imagens, links, etc.) devem ser exibidos e estruturados pelo navegador.</p>
+                </li>
+
+                <li>
+                    <strong>Como define uma TAG no HTML?</strong>
+                    <p>Uma tag é definida entre os sinais de menor que (<code>&lt;</code>) e maior que (<code>&gt;</code>). A maioria possui abertura e fechamento, como <code>&lt;p&gt;Conteúdo&lt;/p&gt;</code>.</p>
+                </li>
+
+                <li>
+                    <strong>O que são atributos em HTML?</strong>
+                    <p>Atributos são propriedades adicionadas às tags de abertura para fornecer informações ou comportamentos adicionais ao elemento, como <code>href</code> em links ou <code>src</code> em imagens.</p>
+                </li>
+
+                <li>
+                    <strong>Qual a estrutura básica em HTML?</strong>
+                    <p>A estrutura básica é composta por:</p>
+                    <pre><code>&lt;!DOCTYPE html&gt;
+&lt;html lang="pt-br"&gt;
+  &lt;head&gt;
+    &lt;meta charset="UTF-8"&gt;
+    &lt;title&gt;Título da Página&lt;/title&gt;
+  &lt;/head&gt;
+  &lt;body&gt;
+    &lt;!-- Conteúdo visível aqui --&gt;
+  &lt;/body&gt;
+&lt;/html&gt;</code></pre>
+                </li>
+
+                <li>
+                    <strong>Explique as TAGS abaixo:</strong>
+                    <ul>
+                        <li><strong>HTML:</strong> Tag raiz que envolve todo o documento da página.</li>
+                        <li><strong>HEAD:</strong> Contém metadados, links de estilos e configurações não visíveis diretamente ao usuário.</li>
+                        <li><strong>META:</strong> Informa configurações da página para o navegador (como codificação de caracteres e responsividade).</li>
+                        <li><strong>TITLE:</strong> Define o título da página exibido na aba do navegador.</li>
+                        <li><strong>BODY:</strong> Contém todo o conteúdo visível da página (textos, imagens, botões).</li>
+                        <li><strong>H1:</strong> Define o título principal de maior importância na página.</li>
+                        <li><strong>OL:</strong> Cria uma lista ordenada (com números ou letras).</li>
+                        <li><strong>LI:</strong> Representa um item dentro de uma lista (ordenada ou não ordenada).</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+
+        <!-- SEÇÃO CSS -->
+        <section id="css" class="card">
+            <h2>PERGUNTAS SOBRE CSS</h2>
+            
+            <ol>
+                <li>
+                    <strong>O que significa CSS?</strong>
+                    <p>Significa <em>Cascading Style Sheets</em> (Folhas de Estilo em Cascata). É utilizado para estilizar a apresentação visual dos elementos HTML.</p>
+                </li>
+
+                <li>
+                    <strong>O que é SELETOR em CSS?</strong>
+                    <p>Um seletor é o elemento que indica qual parte do documento HTML receberá as regras de estilo aplicadas.</p>
+                </li>
+
+                <li>
+                    <strong>Como define quais são os SELETORES no CSS?</strong>
+                    <p>Podem ser definidos por tag (ex: <code>h1</code>), por ID (ex: <code>#meu-id</code>), por classe (ex: <code>.minha-classe</code>) ou por seletores compostos e pseudo-classes.</p>
+                </li>
+
+                <li>
+                    <strong>Qual a estrutura básica em CSS?</strong>
+                    <p>A estrutura é composta por um seletor seguido de um bloco de declarações entre chaves com propriedades e valores:</p>
+                    <pre><code>seletor {
+  propriedade: valor;
+}</code></pre>
+                </li>
+
+                <li>
+                    <strong>Qual a hierarquia de prioridade nos seletores em CSS?</strong>
+                    <p>A ordem de especificidade (do maior para o menor) é:</p>
+                    <ol>
+                        <li>Estilo em linha (inline style: <code>style="..."</code>)</li>
+                        <li>IDs (<code>#id</code>)</li>
+                        <li>Classes, pseudo-classes e atributos (<code>.classe</code>, <code>:hover</code>)</li>
+                        <li>Tags e pseudo-elementos (<code>h1</code>, <code>p</code>)</li>
+                    </ol>
+                    <p><em>Nota: A regra <code>!important</code> se sobressai a todas as especificidades.</em></p>
+                </li>
+
+                <li>
+                    <strong>Explique para que serve as PROPRIEDADES abaixo:</strong>
+                    <ul>
+                        <li><strong>width, height:</strong> Definem a largura (<code>width</code>) e a altura (<code>height</code>) de um elemento.</li>
+                        <li><strong>font-size:</strong> Ajusta o tamanho da fonte do texto.</li>
+                        <li><strong>text-decoration:</strong> Adiciona ou remove decorações de texto, como sublinhado (<code>underline</code>) ou nenhum estilo (<code>none</code>).</li>
+                        <li><strong>text-transform:</strong> Altera a caixa do texto (maiúsculas, minúsculas ou primeira letra maiúscula).</li>
+                        <li><strong>color:</strong> Define a cor do texto.</li>
+                        <li><strong>border:</strong> Define as propriedades da borda do elemento (espessura, estilo e cor).</li>
+                        <li><strong>margin:</strong> Define o espaçamento externo ao redor do elemento.</li>
+                        <li><strong>padding:</strong> Define o espaçamento interno entre a borda do elemento e seu conteúdo.</li>
+                    </ul>
+                </li>
+            </ol>
+        </section>
+    </main>
+    <!-- RODAPÉ -->
+    <footer>
+        <p>Desenvolvido por <strong>Ramon Santos de Alexandria</strong> | Criado para a <strong>PD Case</strong></p>
+    </footer>
+</body>
+</html>
